@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+body {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.no-transition * {
+  transition: none !important;
+}
+
+.container {
+  margin: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.carousel {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  padding: 20px 0;
+  min-height: 500px;
+  height: 100%;
+}
+
+.carousel-actions {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-self: center;
+  padding: 0px 40px;
+}
+
+.called-item img {
+  height: 100%;
+}
+.carousel-actions button {
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  border: 0;
+  font-size: 1.6rem;
+  font-weight: bold;
+  background: white;
+}
+
+/* make it normal */
+/* .carousel-item-hidden {
+  display: none;
+}
+
+.carousel-item-visiable {
+  display: block;
+} */
+
+/* to make transation */
+.carousel-item-hidden {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  top: 20px;
+  bottom: 20px;
+}
+
+.carousel-item-visiable {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+  position: absolute;
+  inset: 0;
+  pointer-events: all;
+  top: 20px;
+  bottom: 20px;
+}
